@@ -166,6 +166,10 @@
   <header>
     <h1>شوف الحشوة قبل تشتري</h1>
     <p class="lead">في صفحة المنتج تنفتح الحشوة لحالها أول ما توصل لها. وفي قائمة المنتجات تنفتح لما تمرّر الماوس على القطعة، وعلى الجوال لما تظهر في الشاشة.</p>
+  <div id="qr-card" style="display:flex;align-items:center;gap:16px;margin-top:20px;padding:14px 16px;background:#fff;border:1px solid #e6dfcf;border-radius:8px;width:fit-content;max-width:100%">
+      <div id="qr" style="width:120px;height:120px;flex:none" aria-label="رمز QR لفتح الصفحة على الجوال"></div>
+      <div><b style="color:#014e46">شوفها من جوالك</b><p style="margin:4px 0 0;color:#5f6a66;font-size:14px">صوّر الرمز بكاميرا الجوال</p><p style="margin:4px 0 0;font-size:12px;color:#5f6a66;direction:ltr">tamimi-7.github.io/delamir-chocolate-cut</p></div>
+    </div>
   </header>
 
   <section>
@@ -319,5 +323,7 @@
 })();
 
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>{try{const q=qrcode(0,'M');q.addData('https://tamimi-7.github.io/delamir-chocolate-cut/');q.make();document.getElementById('qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});}catch(e){document.getElementById('qr-card').hidden=true}}</script>
 </body>
 </html>
